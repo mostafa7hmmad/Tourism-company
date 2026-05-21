@@ -1,0 +1,10 @@
+<ul><li>name:{{ $recievedata['name'] }}</li></ul>
+<ul><li>email:{{ $recievedata['email'] }}</li></ul>
+<ul><li>email:{{ $recievedata['cat_price'] }}</li></ul>
+<ul><li>Packages:{{ $recievedata['Packages'] }}</li></ul>
+<ul><li>phone:{{ $recievedata['phone'] }}</li></ul>
+<ul><li>Arrival:{{ $recievedata['Arrival'] }}</li></ul>
+<ul><li>Departure:{{ $recievedata['Departure'] }}</li></ul>
+<ul><li>Adults:{{ $recievedata['Adults'] }}</li></ul>
+<ul><li>child:{{ $recievedata['child'] }}</li></ul>
+<ul><li>country:{{ $recievedata['country'] }}</li></ul>

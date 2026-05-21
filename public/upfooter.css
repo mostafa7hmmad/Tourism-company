@@ -1,0 +1,35 @@
+.different {
+    background: url(images/2.jpg) no-repeat center 0px fixed;
+    background-size: cover;
+    padding: 5em 0;
+    height: 500px;
+}
+.different_da {
+    background: url(uploades/back/3.png) no-repeat center 0px fixed;
+    background-size: cover;
+    padding: 5em 0;
+    height: 500px;
+}
+.different_da .container .row .box {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    width: 250px;
+    height: 150px;
+    text-align: center;
+}
+.different_da .container .row .box span {
+    color: white;
+    font-size: 35px;
+    font-family: "Merriweather", serif;
+    font-weight: 300;
+    font-style: normal;
+    /* font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; */
+}
+.different_da .container .row .box h2 {
+    color: white;
+    font-size: 35px;
+    font-family: "Merriweather", serif;
+    font-weight: 300;
+    font-style: normal;
+    /* font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; */
+}

@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Gallary extends Model
+{
+    protected $guarded=['id'];
+    protected $fillable = ['name','img'];
+
+    public function photos()
+    {
+        return $this->hasMany(Photo::class);
+    }
+    public function videos()
+    {
+        return $this->hasMany(Video::class);
+    }
+    use HasFactory;
+}
